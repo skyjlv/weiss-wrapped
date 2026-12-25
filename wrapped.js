@@ -400,7 +400,7 @@ function build(data) {
       allTime ? 'Your history' : 'Your year',
       allTime ? `<span class="accent">All time</span> is<br>your era.` : `<span class="accent">${esc(year)}</span> was<br>your era.`,
       `<div class="cards">${stat(ms.length, 'Rounds')}${stat(wins, 'Wins')}${stat(pct(wins, wins + losses + draws), 'Win rate')}${stat(cupWins, 'Series wins')}</div>
-      <p class="subtitle">WS Wrapped · based on CraftWork’s Bushi Wrapped pattern ✦</p>`
+      <p class="subtitle">WS Wrapped ✦</p>`
     ),
   ];
 

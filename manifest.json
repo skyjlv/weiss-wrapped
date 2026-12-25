@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Bushi Stats Exporter",
-  "version": "1.0.1",
-  "description": "Unofficial fan-made hOCG Wrapped and Bushi Navi exporter. Developed by CraftWork. Not affiliated with or endorsed by COVER, hololive, Bushiroad, or Bushi Navi.",
+  "name": "WS Wrapped Exporter",
+  "version": "0.1.0",
+  "description": "Unofficial fan-made Weiß Schwarz Wrapped and Bushi Navi exporter. Not affiliated with or endorsed by Bushiroad or Bushi Navi.",
   "permissions": [
     "webRequest",
     "downloads",
@@ -11,7 +11,9 @@
   ],
   "host_permissions": [
     "https://www.en.bushi-navi.com/*",
-    "https://api-user.en.bushi-navi.com/*"
+    "https://api-user.en.bushi-navi.com/*",
+    "https://www.bushi-navi.com/*",
+    "https://api-user.bushi-navi.com/*"
   ],
   "background": {
     "scripts": [
@@ -19,7 +21,7 @@
     ]
   },
   "action": {
-    "default_title": "Bushi Stats Exporter",
+    "default_title": "WS Wrapped",
     "default_popup": "popup.html",
     "default_icon": {
       "48": "icon48.png"
@@ -27,7 +29,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "bushi-stats-exporter@example.local"
+      "id": "ws-wrapped-exporter@example.local"
     }
   },
   "icons": {
