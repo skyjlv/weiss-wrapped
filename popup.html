@@ -1,1 +1,58 @@
-<!doctype html><html><head><meta charset="utf-8"><style>body{width:285px;background:#201342;color:white;font:15px system-ui;padding:18px}button{display:block;width:100%;padding:13px;margin:10px 0;background:#d9ff94;border:0;border-radius:12px;font-weight:bold;cursor:pointer}input,select{width:95%;padding:8px;border-radius:8px}small{opacity:.8}section{border:1px solid #ffffff40;border-radius:14px;padding:12px;margin:12px 0}h3{margin:0 0 8px;color:#d9ff94;font-size:16px}.hint{font-size:12px;line-height:1.4;color:#e6dcff;margin:7px 0 10px}label{display:block;margin:9px 0 5px}input,select{box-sizing:border-box;width:100%}button{font:700 13px system-ui}#open{background:#eee3ff;color:#201342}</style></head><body><h2>✦ hOCG Wrapped</h2><section aria-labelledby="step1"><h3 id="step1">1. Export your data</h3><p class="hint">Start here. Choose a year or all time, then export your Bushi Navi tournament history.</p><label for="scope">Export range</label><select id="scope"><option value="year">Selected year</option><option value="all">All time</option></select><label id="yearLabel" for="year">Export year <input id="year" type="number" min="2000" max="2100" value="2026"></label><button id="export">Export tournament history</button></section><section aria-labelledby="step2"><h3 id="step2">2. View your Wrapped</h3><p class="hint">Already exported? Open Wrapped and load your JSON file.</p><button id="open">Open Wrapped from JSON</button></section><p id="status"></p><small>Developed by CraftWork</small><p style="font-size:11px;line-height:1.4;opacity:.8">Unofficial fan-made tool. Not affiliated with or endorsed by COVER Corporation, hololive production, Bushiroad, or Bushi Navi.</p><script src="popup.js"></script></body></html>
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body{width:300px;background:#1a2744;color:#f0f4ff;font:14px system-ui;padding:16px}
+    h2{margin:0 0 10px;color:#9ecbff;font-size:18px}
+    section{border:1px solid #ffffff33;border-radius:12px;padding:12px;margin:10px 0}
+    h3{margin:0 0 6px;color:#9ecbff;font-size:14px}
+    .hint{font-size:12px;line-height:1.4;opacity:.85;margin:6px 0 10px}
+    label{display:block;margin:8px 0 4px}
+    input,select{box-sizing:border-box;width:100%;padding:8px;border-radius:8px;border:0}
+    .checks label{display:flex;align-items:center;gap:8px;margin:6px 0}
+    .checks input{width:auto}
+    button{display:block;width:100%;padding:12px;margin:8px 0;background:#9ecbff;color:#102038;border:0;border-radius:10px;font-weight:700;cursor:pointer}
+    #open{background:#e8eeff}
+    small{opacity:.75;font-size:11px;line-height:1.35}
+    #status{min-height:1.2em;font-size:12px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <h2>✦ WS Wrapped</h2>
+
+  <section>
+    <h3>1. Export</h3>
+    <p class="hint">Sign in on EN or JP Bushi Navi, open My Events, refresh once, then export.</p>
+
+    <label for="scope">Range</label>
+    <select id="scope">
+      <option value="year">Selected year</option>
+      <option value="all">All time</option>
+    </select>
+
+    <label id="yearLabel" for="year">Year
+      <input id="year" type="number" min="2000" max="2100" value="2026">
+    </label>
+
+    <p class="hint" style="margin-top:10px">Product lines</p>
+    <div class="checks">
+      <label><input type="checkbox" id="fWs" checked> Weiß Schwarz (main)</label>
+      <label><input type="checkbox" id="fRose" checked> Rose (WSR)</label>
+      <label><input type="checkbox" id="fBlau" checked> Blau</label>
+    </div>
+
+    <button id="export" type="button">Export tournament history</button>
+  </section>
+
+  <section>
+    <h3>2. View</h3>
+    <p class="hint">Or open Wrapped and load a saved JSON.</p>
+    <button id="open" type="button">Open Wrapped</button>
+  </section>
+
+  <p id="status"></p>
+  <small>Fan-made · Not affiliated with Bushiroad. Prize counts are estimates only.</small>
+  <script src="popup.js"></script>
+</body>
+</html>
